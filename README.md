@@ -1,5 +1,13 @@
 # DeepSeek Harness Desktop
 
+> [!WARNING]
+> **本项目已废弃，不再维护。**
+>
+> 废弃原因：DeepSeek 官方已推出桌面版（支持 Windows / macOS），可直接从官网下载安装，无需再使用本项目的第三方封装。
+>
+> 官方入口：[DeepSeek Harness 官网](https://www.deepseek.com/harness/) · [官方下载页](https://www.deepseek.com/download/)
+>
+> 本仓库仅作为历史记录归档保留，不再提供功能更新、兼容适配或问题修复。
 将 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`）
 封装为 Windows 桌面应用：
 
